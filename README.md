@@ -15,6 +15,8 @@ com o GameSir X5. Os controles de Xbox (Bluetooth) e o DualShock 4 seguem o layo
 Android e devem funcionar, mas ainda não foram testados. Recursos que o Xbox 360 não tem
 (touchpad, giroscópio e light bar do DualShock 4) não chegam ao PC.
 
+**[Baixar no CodePlay](https://codeplay.com.br/aplicativos/d761748b-985a-47dc-830c-d3e897e4bd80/joyhub?utm_source=github&utm_medium=referral&utm_campaign=joyhub)** · [Guia passo a passo](https://codeplay.com.br/guias/controle-no-pc-sem-bluetooth?utm_source=github&utm_medium=referral&utm_campaign=joyhub)
+
 ## 1. PC (Windows 10/11)
 
 O aplicativo Windows compartilha o tema grafite/ciano do Android, com fundo embutido,
